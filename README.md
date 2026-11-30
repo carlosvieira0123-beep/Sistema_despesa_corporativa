@@ -1,57 +1,45 @@
-# Sistema de Despesas Corporativas
+[README_atualizado.md](https://github.com/user-attachments/files/35630653/README_atualizado.md)
+# Sistema de Reembolso Corporativo
 
-Projeto Integrador do curso de Gestão da Tecnologia da Informação – UNISA.
-
-O programa foi desenvolvido em Python para registrar e consultar despesas realizadas por funcionários durante viagens corporativas.
+Sistema simples para registrar e consultar despesas de viagens corporativas, desenvolvido em Python como Projeto Integrador do curso de Gestão de TI da UNISA.
 
 ## Funcionalidades
 
-- Cadastro de despesas com geração automática de código.
-- Validação de campos obrigatórios, data e valor.
-- Listagem das despesas cadastradas.
-- Consulta de uma despesa pelo código.
-- Relatório com quantidade de despesas, valor total, média, maior e menor despesa e total por funcionário.
+- Cadastro de despesas e identificação por código.
+- Consulta e listagem de despesas.
+- Relatórios com totais, média, maior e menor despesa e valores por funcionário.
 - Armazenamento dos registros em arquivo CSV.
 
-## Arquivos
+## Como baixar e executar
 
-- `sistema.py`: código-fonte do programa.
-- `despesas.csv`: arquivo de dados criado ou atualizado automaticamente pelo sistema.
-- `sistema.exe`: versão executável para Windows, disponibilizada na área de artefatos do GitHub Actions após a compilação.
+É possível utilizar o programa sem instalar Python, por meio do executável para Windows.
 
-## Executar usando Python
+1. Acesse a página do projeto: [Sistema de Reembolso Corporativo](https://github.com/carlosvieira0123-beep/Sistema_despesa_corporativa).
+2. Abra a seção **Releases**, localizada na página do repositório.
+3. Entre na versão mais recente.
+4. Na área de arquivos da versão (*Assets*), clique em **sistema.exe** para baixar.
+5. Após o download, execute o arquivo `sistema.exe`.
 
-1. Instale o Python 3 no Windows.
-2. Baixe o arquivo `sistema.py` deste repositório.
-3. Abra a pasta onde o arquivo foi salvo.
-4. Na barra de endereço do Explorador de Arquivos, digite `cmd` e pressione Enter.
-5. Execute:
+O programa será aberto no terminal do Windows.
+
+**Importante:** mantenha o arquivo `despesas.csv` na mesma pasta do executável, quando ele já existir. Esse arquivo armazena os registros cadastrados. Não o apague se quiser preservar os dados.
+
+Se o Windows exibir um aviso de segurança ao abrir o executável, confirme que o arquivo foi baixado da seção **Releases** deste repositório antes de prosseguir.
+
+## Executar pelo código-fonte
+
+Também é possível executar o projeto com Python instalado:
 
 ```bash
 python sistema.py
 ```
 
-Se o comando `python` não funcionar, tente:
+## Arquivos do projeto
 
-```bash
-py sistema.py
-```
+- `sistema.py` — código-fonte do sistema.
+- `despesas.csv` — arquivo utilizado para armazenar as despesas cadastradas.
+- `sistema.exe` — versão executável para Windows, disponível na seção **Releases**.
 
-O arquivo `despesas.csv` será criado na pasta de execução após o primeiro cadastro. Mantenha o arquivo CSV junto ao programa para que os registros continuem disponíveis nas próximas execuções.
+## Finalidade acadêmica
 
-## Executar a versão .EXE
-
-1. Baixe `sistema.exe` nos artefatos da execução mais recente do workflow **Gerar executável Windows**, na aba **Actions** deste repositório.
-2. Extraia o arquivo, caso tenha baixado o artefato compactado.
-3. Coloque `sistema.exe` em uma pasta na qual o usuário tenha permissão para gravar arquivos.
-4. Execute `sistema.exe` com dois cliques.
-
-O programa abrirá em uma janela de terminal. O arquivo `despesas.csv` será criado na pasta de execução após o primeiro cadastro. Para manter os registros, não apague nem mova esse CSV entre as execuções.
-
-## Gerar o executável
-
-O executável é compilado no Windows por meio do GitHub Actions e do PyInstaller. Para gerar uma nova versão, envie uma alteração para a branch `main` ou execute manualmente o workflow **Gerar executável Windows** na aba **Actions**.
-
-## Observação
-
-Este sistema é um protótipo acadêmico para demonstração de conceitos introdutórios de programação. Ele registra e apresenta informações de despesas, mas não realiza aprovação nem pagamento de reembolsos.
+Projeto desenvolvido para fins acadêmicos. O sistema é um protótipo de registro e consulta de despesas e não realiza aprovação ou pagamento de reembolsos.
