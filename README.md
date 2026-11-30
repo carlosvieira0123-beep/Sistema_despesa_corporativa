@@ -1,4 +1,3 @@
-[README_atualizado.md](https://github.com/user-attachments/files/35630653/README_atualizado.md)
 # Sistema de Reembolso Corporativo
 
 Sistema simples para registrar e consultar despesas de viagens corporativas, desenvolvido em Python como Projeto Integrador do curso de Gestão de TI da UNISA.
